@@ -1,1 +1,1 @@
-# access-check
+here is guide how to run script
