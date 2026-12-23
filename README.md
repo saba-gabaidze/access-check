@@ -1,1 +1,1 @@
-change the same line to say what the script proves,
+change the same line to say what the script proves
