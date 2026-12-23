@@ -1,3 +1,2 @@
-change the same line to say what the script proves
-here is guide how to run script
-added new line on githoub webstie 
+script proves if the patch really worked and modified as we wanted
+python check.py
